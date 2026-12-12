@@ -19,7 +19,8 @@
 ## 查看
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Decorative-Fauna.ps1'
+# 在水域工程的 project.godot 所在目录运行
+& '.\tools\watergen\Open-Decorative-Fauna.ps1'
 ```
 
 `1` 只看植物、`2` 加入动物；`空格` 暂停/继续，`R` 回到 0 秒；`Tab` 全景/镜头，方向键平移，`Home` 居中，`P` 识别样本，`G` 动物位置/中央留白标记，`Esc` 退出。网页是原生捕获帧；连续动画请打开这个 Godot 预览。

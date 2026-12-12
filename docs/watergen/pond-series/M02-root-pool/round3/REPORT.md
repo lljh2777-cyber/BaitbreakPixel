@@ -15,7 +15,8 @@
 ## 连续动画预览
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Root-Pool-Fauna.ps1'
+# 在水域工程的 project.godot 所在目录运行
+& '.\tools\watergen\Open-Root-Pool-Fauna.ps1'
 ```
 
 `1` 植物 / `2` 动物；空格暂停，`R` 归零；`Tab` 全景/镜头，方向键移动，`Home` 居中；`P` 识别样本、`G` 动物与中央区域标记；`Esc` 退出。网页为固定时间的原生捕获，连续动画使用上述独立 Godot 预览。

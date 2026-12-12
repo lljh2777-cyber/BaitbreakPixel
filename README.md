@@ -19,7 +19,7 @@ Phase 5 已接入生成地图的实际比赛、存档、同版联机与 Watergen
 
 ### 本地 Windows 试玩包：0.27.5
 
-已构建到 `E:\Fish_catches_people\Releases\BaitbreakPixel-0.27.5`，运行其中的 `BaitbreakPixel.exe`；对应 ZIP 同名。仅在构建机器上可用，尚未上传 GitHub Release。生成池塘入口、1,000 局统计、独立包验证及五类地图试玩清单见 [P5 完成记录](docs/test-reports/PHASE05-COMPLETION.md)。
+从水域工程目录进入 `..\..\Releases\BaitbreakPixel-0.27.5`，双击 `BaitbreakPixel.exe` 运行主线试玩包。水域工程本身的默认打包位置是 `..\Releases`。仅在构建机器上可用，尚未上传 GitHub Release。生成池塘入口、1,000 局统计、独立包验证及五类地图试玩清单见 [P5 完成记录](docs/test-reports/PHASE05-COMPLETION.md)。
 
 ### 公开 Windows 试玩包：0.26.4
 

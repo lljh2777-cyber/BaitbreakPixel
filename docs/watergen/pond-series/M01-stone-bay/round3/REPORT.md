@@ -19,7 +19,8 @@
 ## 打开连续动画预览
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Stone-Bay-Fauna.ps1'
+# 在水域工程的 project.godot 所在目录运行
+& '.\tools\watergen\Open-Stone-Bay-Fauna.ps1'
 ```
 
 `1` 植物 / `2` 动物；空格暂停或继续，`R` 归零；`Tab` 全景/镜头，方向键移动，`Home` 居中；`P` 静态识别样本，`G` 动物框与中央参考区；`Esc` 退出。网页展示原生捕获帧，连续动画在 Godot 独立预览中查看。

@@ -22,7 +22,8 @@
 ## 查看与验证
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Plant-Communities.ps1'
+# 在水域工程的 project.godot 所在目录运行
+& '.\tools\watergen\Open-Plant-Communities.ps1'
 ```
 
 `1` 看第一轮地势，`2` 看第二轮植物；`Tab` 切全景/游戏镜头，方向键平移，`P` 开关识别样本，`G` 看留白参考框，`Home` 居中，`Esc` 退出。网页另有滑杆前后对照和五个同位置镜头。

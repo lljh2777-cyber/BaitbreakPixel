@@ -23,7 +23,8 @@
 画廊可以切换 A/B/C，并对照左、中、右镜头的纯画面与识别样本。原生预览：
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Terrain-Directions.ps1'
+# 在水域工程的 project.godot 所在目录运行
+& '.\tools\watergen\Open-Terrain-Directions.ps1'
 ```
 
 - `1/2/3`：选择方案；`Tab`：全景 / 640×360 游戏尺度镜头。

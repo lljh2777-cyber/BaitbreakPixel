@@ -15,7 +15,8 @@
 ## 连续预览
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Reed-Sandbar-Fauna.ps1'
+# 在水域工程的 project.godot 所在目录运行
+& '.\tools\watergen\Open-Reed-Sandbar-Fauna.ps1'
 ```
 
 1 植物 / 2 动物；空格暂停、R 归零；Tab 切换全景/镜头，方向键平移，Home 居中；P 识别样本，G 标记，Esc 退出。网页仅比较固定捕获帧，连续动画在独立 Godot 预览中运行。
