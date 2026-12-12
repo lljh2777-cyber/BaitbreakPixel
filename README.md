@@ -19,7 +19,7 @@
 
 ### 本地 Windows 试玩包：0.29.0
 
-运行 `E:\Fish_catches_people\Releases\BaitbreakPixel-0.29.0\BaitbreakPixel.exe`，EXE 与 PCK 保持同目录；对应 ZIP 同名。本版尚未上传 GitHub Release。旧摄食、NPC、缠线、QTE、抄网规则继续沿用，场景和实际空间使用新的固定地图。截图与验证见 [接入报告](docs/test-reports/WOODLAND-0.29.0.md)。
+从主工程目录进入 `..\Releases\BaitbreakPixel-0.29.0`，双击 `BaitbreakPixel.exe`。EXE 与 PCK 需放在一起，压缩包与版本目录同名。本版尚未上传 GitHub Release。旧摄食、NPC、缠线、QTE、抄网规则继续沿用，场景和实际空间使用新的固定地图。截图与验证见 [接入报告](docs/test-reports/WOODLAND-0.29.0.md)。
 
 ### 公开 Windows 试玩包：0.26.4
 

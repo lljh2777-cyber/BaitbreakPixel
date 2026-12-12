@@ -6,10 +6,10 @@
 
 [四张真实地图的对照画廊](../../artifacts/watergen/wg62-review/gallery.html) · [验证报告](WG62_REPORT.md)
 
-Windows PowerShell：
+在本工程的 `project.godot` 所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-& 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\Open-Ecology-Preview.ps1'
+& '.\tools\watergen\Open-Ecology-Preview.ps1'
 ```
 
 使用本机现有 Godot 4.7.2 与 `D:\python\python.exe`，无需安装依赖。启动器支持 `-Godot` 指定引擎路径。
@@ -40,7 +40,7 @@ Windows PowerShell：
 ## 复现
 
 ```powershell
-& 'D:\python\python.exe' -X utf8 'E:\Fish_catches_people\aquatic_system\BaitbreakPixel-watergen-v2\tools\watergen\run_wg62.py' --godot 'E:\chrome下载\Godot_v4.7.2-stable_win64.exe\Godot_v4.7.2-stable_win64_console.exe'
+& 'D:\python\python.exe' -X utf8 '.\tools\watergen\run_wg62.py' --godot 'E:\chrome下载\Godot_v4.7.2-stable_win64.exe\Godot_v4.7.2-stable_win64_console.exe'
 ```
 
 默认执行导入、群落契约、原生四模式捕获和真实游戏视图检查。`--mode headless` 只跑契约，`--mode native` 跑两类原生检查，`--mode preview` 打开交互预览，`--skip-import` 跳过已完成的导入。

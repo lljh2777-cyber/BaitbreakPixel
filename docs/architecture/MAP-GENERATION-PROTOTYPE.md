@@ -36,7 +36,7 @@ P5.1 初版可玩性门：先完整结构校验，再检查固定框架、饵点
 & 'E:\chrome下载\Godot_v4.7.2-stable_win64.exe\Godot_v4.7.2-stable_win64_console.exe' --path . --script res://tools/preview_generated_pond.gd -- --map-seed=42
 ```
 
-预览支持手动 Seed、重新生成同 Seed、随机 Seed、复制 Seed、显示/隐藏检查层。它直接读取 MapContext 和已有像素木石草绘制模块，不创建 WorldSimulation，不启动比赛、不登记地图。检查层显示保护区与能力轮廓；六个标记是候选食物位置，不包含未来食物/Hook 真值。可加 `--preview-output=E:/Fish_catches_people/BaitbreakPixel/artifacts/preview-42.png` 保存图并退出。
+预览支持手动 Seed、重新生成同 Seed、随机 Seed、复制 Seed、显示/隐藏检查层。它直接读取 MapContext 和已有像素木石草绘制模块，不创建 WorldSimulation，不启动比赛、不登记地图。检查层显示保护区与能力轮廓；六个标记是候选食物位置，不包含未来食物/Hook 真值。可加 `--preview-output=res://artifacts/preview-42.png` 保存图并退出。
 
 生成地图使用独立的 generated_pond_prototype 视觉 profile，避免把经典池塘的固定木纹路径套到新木组。未接入 Watergen；地图轮廓均由 Authority 多边形提供。覆盖率是多边形面积之和除以水域面积（重叠部分重复计入），用于原型预算比较，不是精确并集覆盖率。
 
